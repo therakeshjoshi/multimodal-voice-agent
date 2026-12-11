@@ -1,0 +1,12 @@
+.env
+.git
+.gitignore
+__pycache__
+*.pyc
+venv/
+.venv/
+*.pt
+*.bin
+report/
+README.md
+.dockerignore
